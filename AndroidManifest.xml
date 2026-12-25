@@ -14,7 +14,7 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
     package="org.omnirom.omnistyle"
     android:versionCode="1"
     android:versionName="1.0" >
@@ -34,8 +34,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     <application
         android:allowBackup="false"
         android:label="OmniStyle"
-        android:icon="@drawable/candy_icon"
-        android:theme="@style/Theme.OmniStyle" >
+        android:icon="@mipmap/hiru_ic_launcher"
+        android:theme="@style/Theme.OmniStyle" tools:replace="android:icon">
         <activity
             android:name=".BrowseHeaderActivity"
             android:label="@string/omnistyle_browse_header"
